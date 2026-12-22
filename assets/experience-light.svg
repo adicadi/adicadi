@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="100%" role="img" aria-label="Experience summary: Belzir GmbH in Berlin and Pixlia Tech remote">
+  <!-- Left card: Belzir GmbH -->
+  <rect x="0.5" y="0.5" width="564" height="131" rx="12" fill="#f7f3ec" stroke="#141519" stroke-opacity="0.10" stroke-width="1"/>
+  <circle cx="24" cy="28" r="3" fill="#3d6b00"/>
+  <text x="36" y="32" fill="#141519" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="600">Belzir GmbH</text>
+  <text x="136" y="32" fill="#5d606a" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11">Berlin · Full-Stack &amp; GenAI</text>
+  <text x="544" y="32" text-anchor="end" fill="#5d606a" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11">05/2026 – 09/2026</text>
+
+  <line x1="20" y1="48" x2="544" y2="48" stroke="#141519" stroke-opacity="0.08" stroke-width="1"/>
+
+  <text x="20" y="72" fill="#484a52" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="12.5">Multi-tenant DMARC SaaS (FastAPI, PostgreSQL, React), Claude HITL alert-triage</text>
+  <text x="20" y="91" fill="#484a52" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="12.5">agent, on-premise HR extractor, and Flutter kiosk app across nine Ubuntu VMs.</text>
+
+  <text x="20" y="114" fill="#5d606a" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="10.5">FastAPI · PostgreSQL · React · Claude API · Flutter · Docker · Keycloak · Zabbix</text>
+
+  <!-- Right card: Pixlia Tech -->
+  <rect x="578.5" y="0.5" width="321" height="131" rx="12" fill="#f7f3ec" stroke="#141519" stroke-opacity="0.10" stroke-width="1"/>
+  <text x="598" y="32" fill="#141519" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="600">Pixlia Tech</text>
+  <text x="880" y="32" text-anchor="end" fill="#5d606a" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11">03/2024 – 09/2024</text>
+
+  <line x1="598" y1="48" x2="880" y2="48" stroke="#141519" stroke-opacity="0.08" stroke-width="1"/>
+
+  <text x="598" y="72" fill="#484a52" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="12.5">Machine Learning Intern (Remote). Built</text>
+  <text x="598" y="91" fill="#484a52" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="12.5">LLM REST APIs and PyTorch benchmarks.</text>
+
+  <text x="598" y="114" fill="#5d606a" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="10.5">Python · PyTorch · scikit-learn · pandas</text>
+</svg>
