@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">Aditya Chaudhary — Swiss Kinetic Architecture Poster (Dark)</title>
+  <desc id="desc">Editorial technical overview of Aditya Chaudhary's AI systems architecture, production LLM guardrails, API latency reduction from 1,300 ms to 75 ms, and live telemetry waveform.</desc>
+
+  <defs>
+    <clipPath id="osc-clip">
+      <rect x="136" y="314" width="540" height="38" />
+    </clipPath>
+
+    <linearGradient id="bar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c6f042" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#c6f042" stop-opacity="1" />
+    </linearGradient>
+
+    <pattern id="micro-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#151924" stroke-width="0.6" />
+    </pattern>
+  </defs>
+
+  <style>
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    /* Live availability pulse */
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.75; }
+      70% { transform: scale(2.4); opacity: 0; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    .avail-ring {
+      animation: pulseRing 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    /* Kinetic data streams between architectural pillars */
+    @keyframes flowForward {
+      from { stroke-dashoffset: 48; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes flowReturn {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 64; }
+    }
+    .stream-fast {
+      stroke-dasharray: 10 14;
+      animation: flowForward 1.6s linear infinite;
+    }
+    .stream-slow {
+      stroke-dasharray: 6 18;
+      animation: flowForward 2.2s linear infinite;
+    }
+    .stream-return {
+      stroke-dasharray: 4 12;
+      animation: flowReturn 3.2s linear infinite;
+    }
+
+    /* Latency bar compression: 1,300 ms -> 75 ms */
+    @keyframes latencyShrink {
+      0%, 14% { transform: scaleX(1); }
+      38%, 84% { transform: scaleX(0.085); }
+      94%, 100% { transform: scaleX(1); }
+    }
+    .latency-bar {
+      transform-box: fill-box;
+      transform-origin: 0 0;
+      animation: latencyShrink 6.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    @keyframes markerShift {
+      0%, 14% { transform: translateX(248px); opacity: 0.55; }
+      38%, 84% { transform: translateX(21.1px); opacity: 1; }
+      94%, 100% { transform: translateX(248px); opacity: 0.55; }
+    }
+    .latency-marker {
+      animation: markerShift 6.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    /* Baseline live oscilloscope wave */
+    @keyframes oscScroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-300px); }
+    }
+    .osc-wave {
+      animation: oscScroll 5.5s linear infinite;
+    }
+
+    /* Subtle node heartbeat */
+    @keyframes nodeBlink {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .node-1 { animation: nodeBlink 2.4s ease-in-out infinite 0s; }
+    .node-2 { animation: nodeBlink 2.4s ease-in-out infinite 0.8s; }
+    .node-3 { animation: nodeBlink 2.4s ease-in-out infinite 1.6s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .avail-ring,
+      .stream-fast,
+      .stream-slow,
+      .stream-return,
+      .latency-bar,
+      .latency-marker,
+      .osc-wave,
+      .node-1,
+      .node-2,
+      .node-3 {
+        animation: none !important;
+      }
+      .avail-ring { opacity: 0; }
+      .latency-bar { transform: scaleX(0.085); }
+      .latency-marker { transform: translateX(21.1px); opacity: 1; }
+      .node-1, .node-2, .node-3 { opacity: 1; }
+    }
+  </style>
+
+  <!-- Canvas & Swiss Technical Grid -->
+  <rect x="0.5" y="0.5" width="899" height="359" rx="10" fill="#0b0d12" stroke="#232836" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="358" rx="9.5" fill="url(#micro-grid)" opacity="0.65" />
+
+  <!-- Structural Swiss Grid Lines -->
+  <line x1="24" y1="112" x2="876" y2="112" stroke="#232836" stroke-width="1" />
+  <line x1="24" y1="306" x2="876" y2="306" stroke="#232836" stroke-width="1" />
+  <line x1="572" y1="20" x2="572" y2="306" stroke="#232836" stroke-width="1" />
+
+  <!-- Swiss Registration Crosshairs -->
+  <g stroke="#52586a" stroke-width="1">
+    <path d="M568 112 h8 M572 108 v8" />
+    <path d="M568 306 h8 M572 302 v8" />
+    <path d="M24 109 v6 M876 109 v6" />
+    <path d="M24 303 v6 M876 303 v6" />
+  </g>
+
+  <!-- ZONE 1: TOP EDITORIAL HEADER -->
+  <text x="36" y="36" class="font-mono" font-size="10" letter-spacing="1.4" fill="#848896">ADICADI / SYSTEMS ARCHITECTURE · 2026</text>
+  <text x="36" y="76" class="font-sans" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#f2f2ee">Aditya Chaudhary</text>
+  <text x="36" y="98" class="font-sans" font-size="12" fill="#a8abb6">AI Systems &amp; Full-Stack Engineer — LLM Guardrails, Low-Latency APIs, Ops</text>
+
+  <!-- Right: Quiet Mono Metadata & Live Availability -->
+  <g transform="translate(594, 32)">
+    <circle cx="0" cy="0" r="3.5" fill="#c6f042" class="avail-ring" />
+    <circle cx="0" cy="0" r="3.5" fill="#c6f042" />
+  </g>
+  <text x="606" y="36" class="font-mono" font-size="10" font-weight="600" letter-spacing="1.1" fill="#c6f042">OPEN TO AI / SYSTEMS ROLES</text>
+
+  <g class="font-mono" font-size="10.5">
+    <text x="588" y="59" fill="#848896">LOC</text>
+    <text x="630" y="59" fill="#f2f2ee">Cottbus / Berlin, DE</text>
+
+    <text x="588" y="77" fill="#848896">EDU</text>
+    <text x="630" y="77" fill="#a8abb6">M.Sc. AI · BTU (92 ECTS)</text>
+
+    <text x="588" y="95" fill="#848896">WEB</text>
+    <text x="630" y="95" fill="#a8abb6">adicadi.github.io</text>
+  </g>
+
+  <!-- ZONE 2A: KINETIC DATA-FLOW ARCHITECTURE (LEFT COLUMN) -->
+  <text x="36" y="135" class="font-mono" font-size="9.5" letter-spacing="1.2" fill="#848896">01 / KINETIC PIPELINE ARCHITECTURE</text>
+  <text x="556" y="135" text-anchor="end" class="font-mono" font-size="9.5" letter-spacing="0.8" fill="#a8abb6">END-TO-END SYSTEM FLOW</text>
+
+  <!-- Animated Curved Data Streams: Pillar 1 -> Pillar 2 -->
+  <g fill="none">
+    <path d="M 176 196 C 196 196, 206 184, 226 184" stroke="#252b3b" stroke-width="1.5" />
+    <path d="M 176 232 C 196 232, 206 244, 226 244" stroke="#252b3b" stroke-width="1.5" />
+    <path d="M 176 196 C 196 196, 206 184, 226 184" stroke="#c6f042" stroke-width="1.75" stroke-linecap="round" class="stream-fast" />
+    <path d="M 176 232 C 196 232, 206 244, 226 244" stroke="#a8abb6" stroke-width="1.4" stroke-linecap="round" class="stream-slow" />
+  </g>
+
+  <!-- Animated Curved Data Streams: Pillar 2 -> Pillar 3 -->
+  <g fill="none">
+    <path d="M 366 184 C 386 184, 396 196, 416 196" stroke="#252b3b" stroke-width="1.5" />
+    <path d="M 366 244 C 386 244, 396 232, 416 232" stroke="#252b3b" stroke-width="1.5" />
+    <path d="M 366 184 C 386 184, 396 196, 416 196" stroke="#c6f042" stroke-width="1.75" stroke-linecap="round" class="stream-fast" />
+    <path d="M 366 244 C 386 244, 396 232, 416 232" stroke="#a8abb6" stroke-width="1.4" stroke-linecap="round" class="stream-slow" />
+  </g>
+
+  <!-- Subtle Closed-Loop Telemetry Return Path (Pillar 3 -> Pillar 1) -->
+  <path d="M 486 282 C 486 297, 106 297, 106 282" fill="none" stroke="#252b3b" stroke-width="1" />
+  <path d="M 486 282 C 486 297, 106 297, 106 282" fill="none" stroke="#c6f042" stroke-width="1.1" stroke-opacity="0.7" class="stream-return" />
+
+  <!-- Pillar 1: Data & SQL -->
+  <g transform="translate(36, 150)">
+    <rect x="0" y="0" width="140" height="132" rx="6" fill="#11141c" stroke="#262c3d" stroke-width="1" />
+    <rect x="0" y="0" width="140" height="2.5" rx="1.25" fill="#c6f042" />
+    <text x="12" y="21" class="font-mono" font-size="9" fill="#848896">01</text>
+    <circle cx="126" cy="18" r="2.5" fill="#c6f042" class="node-1" />
+    <text x="12" y="42" class="font-sans" font-size="13.5" font-weight="600" fill="#f2f2ee">Data &amp; SQL</text>
+    <line x1="12" y1="52" x2="128" y2="52" stroke="#1f2433" stroke-width="1" />
+    <text x="12" y="70" class="font-mono" font-size="9.2" fill="#a8abb6">FastAPI · Postgres</text>
+    <text x="12" y="85" class="font-mono" font-size="9.2" fill="#a8abb6">Multi-tenant DMARC</text>
+    <text x="12" y="100" class="font-mono" font-size="9.2" fill="#a8abb6">Zero-storage HR</text>
+    <text x="12" y="121" class="font-mono" font-size="9.5" font-weight="600" fill="#c6f042">94% CACHE HIT</text>
+    <circle cx="140" cy="46" r="2.5" fill="#c6f042" />
+    <circle cx="140" cy="82" r="2.5" fill="#848896" />
+  </g>
+
+  <!-- Pillar 2: LLM Guardrails -->
+  <g transform="translate(226, 150)">
+    <rect x="0" y="0" width="140" height="132" rx="6" fill="#11141c" stroke="#262c3d" stroke-width="1" />
+    <rect x="0" y="0" width="140" height="2.5" rx="1.25" fill="#c6f042" />
+    <text x="12" y="21" class="font-mono" font-size="9" fill="#848896">02</text>
+    <circle cx="126" cy="18" r="2.5" fill="#c6f042" class="node-2" />
+    <text x="12" y="42" class="font-sans" font-size="13.5" font-weight="600" fill="#f2f2ee">LLM Guardrails</text>
+    <line x1="12" y1="52" x2="128" y2="52" stroke="#1f2433" stroke-width="1" />
+    <text x="12" y="70" class="font-mono" font-size="9.2" fill="#a8abb6">Claude HITL Triage</text>
+    <text x="12" y="85" class="font-mono" font-size="9.2" fill="#a8abb6">59–73% local route</text>
+    <text x="12" y="100" class="font-mono" font-size="9.2" fill="#a8abb6">25 regression tests</text>
+    <text x="12" y="121" class="font-mono" font-size="9.5" font-weight="600" fill="#c6f042">~$0.18 / DAY</text>
+    <circle cx="0" cy="34" r="2.5" fill="#c6f042" />
+    <circle cx="0" cy="94" r="2.5" fill="#848896" />
+    <circle cx="140" cy="34" r="2.5" fill="#c6f042" />
+    <circle cx="140" cy="94" r="2.5" fill="#848896" />
+  </g>
+
+  <!-- Pillar 3: Production Ops -->
+  <g transform="translate(416, 150)">
+    <rect x="0" y="0" width="140" height="132" rx="6" fill="#11141c" stroke="#262c3d" stroke-width="1" />
+    <rect x="0" y="0" width="140" height="2.5" rx="1.25" fill="#c6f042" />
+    <text x="12" y="21" class="font-mono" font-size="9" fill="#848896">03</text>
+    <circle cx="126" cy="18" r="2.5" fill="#c6f042" class="node-3" />
+    <text x="12" y="42" class="font-sans" font-size="13.5" font-weight="600" fill="#f2f2ee">Production Ops</text>
+    <line x1="12" y1="52" x2="128" y2="52" stroke="#1f2433" stroke-width="1" />
+    <text x="12" y="70" class="font-mono" font-size="9.2" fill="#a8abb6">9 Ubuntu VMs · Linux</text>
+    <text x="12" y="85" class="font-mono" font-size="9.2" fill="#a8abb6">Keycloak · OpenXPKI</text>
+    <text x="12" y="100" class="font-mono" font-size="9.2" fill="#a8abb6">Zabbix / Grafana</text>
+    <text x="12" y="121" class="font-mono" font-size="9.5" font-weight="600" fill="#c6f042">120/120 TESTS</text>
+    <circle cx="0" cy="46" r="2.5" fill="#c6f042" />
+    <circle cx="0" cy="82" r="2.5" fill="#848896" />
+  </g>
+
+  <!-- ZONE 2B: KINETIC LATENCY COMPARISON (RIGHT COLUMN) -->
+  <text x="588" y="135" class="font-mono" font-size="9.5" letter-spacing="1.2" fill="#848896">02 / CORE API LATENCY</text>
+  <text x="864" y="135" text-anchor="end" class="font-mono" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#c6f042">17.3× FASTER</text>
+
+  <!-- Latency Benchmark Panel -->
+  <rect x="588" y="150" width="276" height="132" rx="6" fill="#11141c" stroke="#262c3d" stroke-width="1" />
+
+  <!-- Baseline Row -->
+  <text x="602" y="172" class="font-mono" font-size="9.5" fill="#848896">BEFORE · BASELINE</text>
+  <text x="850" y="172" text-anchor="end" class="font-mono" font-size="10.5" fill="#a8abb6">1,300 ms</text>
+  <rect x="602" y="180" width="248" height="10" rx="2" fill="#232836" />
+
+  <!-- Optimized Animated Row -->
+  <text x="602" y="211" class="font-mono" font-size="9.5" fill="#f2f2ee">AFTER · OPTIMIZED</text>
+  <text x="850" y="211" text-anchor="end" class="font-mono" font-size="12" font-weight="700" fill="#c6f042">75 ms</text>
+
+  <!-- Track + Animated Shrinking Bar -->
+  <rect x="602" y="219" width="248" height="14" rx="2" fill="#181c27" stroke="#262c3d" stroke-width="0.75" />
+  <g transform="translate(602, 219)">
+    <rect x="0" y="0" width="248" height="14" rx="2" fill="url(#bar-grad)" class="latency-bar" />
+    <line x1="0" y1="-3" x2="0" y2="17" stroke="#f2f2ee" stroke-width="1.5" class="latency-marker" />
+  </g>
+
+  <!-- Footer KPI inside Benchmark Panel -->
+  <line x1="602" y1="247" x2="850" y2="247" stroke="#1f2433" stroke-width="1" />
+  <text x="602" y="263" class="font-mono" font-size="9" fill="#848896">DELTA</text>
+  <text x="602" y="275" class="font-mono" font-size="10" font-weight="600" fill="#f2f2ee">−94.2% latency</text>
+
+  <line x1="726" y1="252" x2="726" y2="276" stroke="#1f2433" stroke-width="1" />
+  <text x="738" y="263" class="font-mono" font-size="9" fill="#848896">HACKATHONS</text>
+  <text x="738" y="275" class="font-mono" font-size="10" font-weight="600" fill="#f2f2ee">2× 1st Place '26</text>
+
+  <!-- ZONE 3: BASELINE LIVE OSCILLOSCOPE / SIGNAL STRIP -->
+  <text x="36" y="330" class="font-mono" font-size="9" letter-spacing="1.2" fill="#848896">SIGNAL</text>
+  <text x="36" y="343" class="font-mono" font-size="9.5" fill="#c6f042">LIVE TELEMETRY</text>
+
+  <!-- Oscilloscope Centerline & Ticks (x=136..676, generous clearance before right label) -->
+  <line x1="136" y1="333" x2="676" y2="333" stroke="#1d2230" stroke-width="1" />
+  <g stroke="#262c3d" stroke-width="1">
+    <line x1="136" y1="322" x2="136" y2="344" />
+    <line x1="186" y1="329" x2="186" y2="337" />
+    <line x1="286" y1="329" x2="286" y2="337" />
+    <line x1="386" y1="329" x2="386" y2="337" />
+    <line x1="486" y1="329" x2="486" y2="337" />
+    <line x1="586" y1="329" x2="586" y2="337" />
+    <line x1="676" y1="322" x2="676" y2="344" />
+  </g>
+
+  <!-- Clipped Animated Oscilloscope Waveform (300px seamless period) -->
+  <g clip-path="url(#osc-clip)">
+    <g class="osc-wave">
+      <path d="M 136 333 L 196 333 C 206 333, 210 328, 216 328 C 222 328, 226 337, 232 337 C 238 337, 242 318, 248 318 C 254 318, 258 348, 264 348 C 270 348, 274 326, 280 326 C 286 326, 290 335, 298 333 L 436 333
+               L 496 333 C 506 333, 510 328, 516 328 C 522 328, 526 337, 532 337 C 538 337, 542 318, 548 318 C 554 318, 558 348, 564 348 C 570 348, 574 326, 580 326 C 586 326, 590 335, 598 333 L 736 333
+               L 796 333 C 806 333, 810 328, 816 328 C 822 328, 826 337, 832 337 C 838 337, 842 318, 848 318 C 854 318, 858 348, 864 348 C 870 348, 874 326, 880 326 C 886 326, 890 335, 898 333 L 1036 333"
+            fill="none" stroke="#c6f042" stroke-opacity="0.9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <text x="864" y="337" text-anchor="end" class="font-mono" font-size="9.5" letter-spacing="1.1" fill="#a8abb6">BUILD · SHIP · VERIFY</text>
+</svg>
