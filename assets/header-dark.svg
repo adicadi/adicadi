@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 212" width="100%" role="img" aria-label="Aditya Chaudhary — Full-Stack AI and Data Engineer based in Cottbus and Berlin, Germany">
+  <defs>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#f2f2ee" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base surface (Precision Graphite from adicadi.github.io) -->
+  <rect x="0.5" y="0.5" width="879" height="211" rx="12" fill="#0d0f14" stroke="#f2f2ee" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Subtle architectural grid in right telemetry panel -->
+  <rect x="572" y="1" width="307" height="210" rx="11" fill="url(#grid-dark)"/>
+  <line x1="572" y1="16" x2="572" y2="196" stroke="#f2f2ee" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Left column: identity & thesis -->
+  <circle cx="36" cy="40" r="3.5" fill="#c6f042"/>
+  <text x="48" y="44" fill="#a8abb6" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400">Cottbus / Berlin, Germany  ·  M.Sc. AI, BTU</text>
+
+  <text x="32" y="96" fill="#f2f2ee" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="-0.6">Aditya Chaudhary</text>
+
+  <text x="32" y="126" fill="#a8abb6" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Data pipelines, AI guardrails, and production systems</text>
+
+  <!-- Quiet stack line -->
+  <line x1="32" y1="154" x2="536" y2="154" stroke="#f2f2ee" stroke-opacity="0.08" stroke-width="1"/>
+  <text x="32" y="178" fill="#848896" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400">Python · FastAPI · PostgreSQL · TypeScript · React · Docker · Linux</text>
+
+  <!-- Right column: signature 3-stage systems schematic -->
+  <g transform="translate(600, 32)">
+    <!-- Stage 01 -->
+    <rect x="0" y="0" width="248" height="36" rx="8" fill="#151821" stroke="#f2f2ee" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="14" y="22" fill="#848896" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11">01</text>
+    <text x="40" y="22" fill="#f2f2ee" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">Data &amp; Ingestion</text>
+    <text x="234" y="22" text-anchor="end" fill="#848896" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="10.5">SQL · API</text>
+
+    <!-- Connector 1 -> 2 -->
+    <line x1="20" y1="36" x2="20" y2="56" stroke="#f2f2ee" stroke-opacity="0.18" stroke-width="1"/>
+
+    <!-- Stage 02 (Accent focus) -->
+    <rect x="0" y="56" width="248" height="36" rx="8" fill="#181c26" stroke="#c6f042" stroke-opacity="0.40" stroke-width="1"/>
+    <circle cx="20" cy="74" r="3" fill="#c6f042"/>
+    <text x="40" y="78" fill="#f2f2ee" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">LLM Guardrails</text>
+    <text x="234" y="78" text-anchor="end" fill="#c6f042" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="10.5">Eval · HITL</text>
+
+    <!-- Connector 2 -> 3 -->
+    <line x1="20" y1="92" x2="20" y2="112" stroke="#f2f2ee" stroke-opacity="0.18" stroke-width="1"/>
+
+    <!-- Stage 03 -->
+    <rect x="0" y="112" width="248" height="36" rx="8" fill="#151821" stroke="#f2f2ee" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="14" y="134" fill="#848896" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="11">03</text>
+    <text x="40" y="134" fill="#f2f2ee" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">Production UI &amp; Ops</text>
+    <text x="234" y="134" text-anchor="end" fill="#848896" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="10.5">React · Linux</text>
+  </g>
+</svg>
