@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 200" width="390" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Alert triage routing</title>
+  <desc id="d">Local rules settle 59 to 73 percent of alerts. The rest go to Claude, then to an analyst for approval.</desc>
+  <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:13px;fill:#1f2328}.m{fill:#59636e}</style>
+  <path d="M.5.5H389.5V199.5H.5ZM0 36.5H390" fill="none" stroke="#d1d9e0" shape-rendering="crispEdges"/>
+  <text x="20" y="23" class="m">fig. 2  alert triage</text>
+  <rect x="20.5" y="64.5" width="70" height="34" fill="none" stroke="#59636e" shape-rendering="crispEdges"/><text x="55.0" y="86" text-anchor="middle">alerts</text>
+  <rect x="126.5" y="64.5" width="104" height="34" fill="none" stroke="#59636e" shape-rendering="crispEdges"/><text x="178.0" y="86" text-anchor="middle">local rules</text>
+  <rect x="126.5" y="138.5" width="104" height="34" fill="none" stroke="#59636e" shape-rendering="crispEdges"/><text x="178.0" y="160" text-anchor="middle">Claude</text>
+  <rect x="276.5" y="138.5" width="94" height="34" fill="none" stroke="#59636e" shape-rendering="crispEdges"/><text x="323.0" y="160" text-anchor="middle">analyst</text>
+  <path d="M91 81.5H120" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M126 81.5l-8-4v8Z" fill="#59636e"/>
+  <path d="M231 81.5H270" stroke="#3d6b00" stroke-width="1.5" fill="none"/><path d="M276 81.5l-8-4v8Z" fill="#3d6b00"/>
+  <path d="M231 155.5H270" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M276 155.5l-8-4v8Z" fill="#59636e"/>
+  <path d="M178.5 99V132" stroke="#59636e" stroke-width="1.5"/><path d="M178.5 138l-4-8h8Z" fill="#59636e"/>
+  <text x="284" y="79">59–73%</text><text x="284" y="96" class="m">settled</text><text x="190" y="123" class="m">the rest</text>
+</svg>

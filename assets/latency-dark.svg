@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 200" width="390" height="200" role="img" aria-labelledby="t d">
+  <title id="t">API latency before and after</title>
+  <desc id="d">One endpoint went from 1,300 ms to 75 ms. Bars are drawn to scale.</desc>
+  <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:13px;fill:#e6edf3}.m{fill:#9198a1}</style>
+  <path d="M.5.5H389.5V199.5H.5ZM0 36.5H390" fill="none" stroke="#30363d" shape-rendering="crispEdges"/>
+  <text x="20" y="23" class="m">fig. 1  API latency, one endpoint</text>
+  <text x="20" y="70" class="m">before</text><text x="370" y="70" text-anchor="end">1,300 ms</text>
+  <path d="M20 80H366a4 4 0 0 1 4 4V94a4 4 0 0 1-4 4H20Z" fill="#656c76"/>
+  <text x="20" y="136" class="m">after</text><text x="370" y="136" text-anchor="end">75 ms</text>
+  <path d="M20 146H36.2a4 4 0 0 1 4 4V160a4 4 0 0 1-4 4H20Z" fill="#c6f042"/>
+  <path d="M20.5 76V102M20.5 142V168" stroke="#9198a1" shape-rendering="crispEdges"/>
+</svg>
